@@ -1,0 +1,21 @@
+{
+  "Daozang-Windows-x64.zip": "973f88758d621de06bd46f93121fcd041c2ac940346c4b9185029a4524997a86",
+  "Daozang-Android-test.apk": "973f88758d621de06bd46f93121fcd041c2ac940346c4b9185029a4524997a86",
+  "Daozang-Android-test.aab": "973f88758d621de06bd46f93121fcd041c2ac940346c4b9185029a4524997a86",
+  "原文在内置宋体中未覆盖的不同字符数": 1655,
+  "其中私用区字符": 1655,
+  "私用区及缺字示例": [
+    "U+E0A8",
+    "U+E09F",
+    "U+E1FD",
+    "U+E094",
+    "U+E0D2",
+    "U+E026",
+    "U+E00F",
+    "U+E018",
+    "U+E28C",
+    "U+E4C1",
+    "U+E39C",
+    "U+E73A"
+  ]
+}

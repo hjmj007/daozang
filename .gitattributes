@@ -1,0 +1,9 @@
+data/source/** -text
+data/catalog.txt -text
+*.ttf binary
+*.jar binary
+*.png binary
+*.pdf binary
+*.docx binary
+*.sh text eol=lf
+app/android/gradlew text eol=lf

@@ -1,0 +1,16 @@
+/buildkit/
+/dist/
+/app/assets/library.sqlite
+/data/staging.sqlite
+/ios-cloud/*
+!/ios-cloud/.github/
+**/desk.sqlite*
+**/.env
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.p8
+**/*.mobileprovision
+**/key.properties
+**/local.properties
+**/__pycache__/

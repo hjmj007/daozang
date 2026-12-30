@@ -1,0 +1,107 @@
+
+jar verified.
+
+Warning: 
+This jar contains entries whose certificate chain is invalid. Reason: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+This jar contains entries whose signer certificate is self-signed.
+This jar contains signatures that do not include a timestamp. Without a timestamp, users may not be able to validate this jar after any of the signer certificates expire (as early as 2056-12-22).
+POSIX file permission and/or symlink attributes detected. These attributes are ignored when signing and are not protected by the signature.
+
+This JAR file contains internal inconsistencies that may result in different contents when reading via JarFile and JarInputStream:
+- Manifest is missing when reading via JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libapp.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libdartjni.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libflutter.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libapp.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libdartjni.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libflutter.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libapp.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libdartjni.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libflutter.so.sym is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.gradle/app-metadata.properties is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.libraries/dependencies.pb is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.profiles/baseline.prof is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools.build.profiles/baseline.profm is signed in JarFile but is not signed in JarInputStream
+- Entry BUNDLE-METADATA/com.android.tools/r8.json is signed in JarFile but is not signed in JarInputStream
+- Entry BundleConfig.pb is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets.pb is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/AssetManifest.bin is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/FontManifest.json is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/NOTICES.Z is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/NativeAssetsManifest.json is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/assets/OFL.txt is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/assets/library.sqlite is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/assets/opencc-license.txt is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/assets/serif.ttf is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/fonts/MaterialIcons-Regular.otf is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/shaders/ink_sparkle.frag is signed in JarFile but is not signed in JarInputStream
+- Entry base/assets/flutter_assets/shaders/stretch_effect.frag is signed in JarFile but is not signed in JarInputStream
+- Entry base/dex/classes.dex is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/arm64-v8a/libapp.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/arm64-v8a/libdartjni.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/arm64-v8a/libflutter.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/arm64-v8a/libsqlite3.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/armeabi-v7a/libapp.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/armeabi-v7a/libdartjni.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/armeabi-v7a/libflutter.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/armeabi-v7a/libsqlite3.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/x86_64/libapp.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/x86_64/libdartjni.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/x86_64/libflutter.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/lib/x86_64/libsqlite3.so is signed in JarFile but is not signed in JarInputStream
+- Entry base/manifest/AndroidManifest.xml is signed in JarFile but is not signed in JarInputStream
+- Entry base/native.pb is signed in JarFile but is not signed in JarInputStream
+- Entry base/res/drawable-v21/launch_background.xml is signed in JarFile but is not signed in JarInputStream
+- Entry base/res/mipmap-hdpi-v4/ic_launcher.png is signed in JarFile but is not signed in JarInputStream
+- Entry base/res/mipmap-mdpi-v4/ic_launcher.png is signed in JarFile but is not signed in JarInputStream
+- Entry base/res/mipmap-xhdpi-v4/ic_launcher.png is signed in JarFile but is not signed in JarInputStream
+- Entry base/res/mipmap-xxhdpi-v4/ic_launcher.png is signed in JarFile but is not signed in JarInputStream
+- Entry base/res/mipmap-xxxhdpi-v4/ic_launcher.png is signed in JarFile but is not signed in JarInputStream
+- Entry base/resources.pb is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/DebugProbesKt.bin is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.activity_activity.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.annotation_annotation-experimental.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.arch.core_core-runtime.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.core_core-ktx.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.core_core.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.customview_customview.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.exifinterface_exifinterface.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.fragment_fragment.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.interpolator_interpolator.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-livedata-core.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-livedata.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-process.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-runtime.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.loader_loader.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.profileinstaller_profileinstaller.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.savedstate_savedstate.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.startup_startup-runtime.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.tracing_tracing.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.versionedparcelable_versionedparcelable.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.viewpager_viewpager.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.window.extensions.core_core.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.window_window-java.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx.window_window.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/androidx/annotation/annotation/LICENSE.txt is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/com/android/build/gradle/app-metadata.properties is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/kotlinx_coroutines_android.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/kotlinx_coroutines_core.version is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/services/o0 is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/services/p0 is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/META-INF/version-control-info.textproto is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin-tooling-metadata.json is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/annotation/annotation.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/collections/collections.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/concurrent/atomics/atomics.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/coroutines/coroutines.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/internal/internal.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/kotlin.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/ranges/ranges.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry base/root/kotlin/reflect/reflect.kotlin_builtins is signed in JarFile but is not signed in JarInputStream
+- Entry META-INF/MANIFEST.MF is signed in JarFile but is not signed in JarInputStream
+
+Re-run with the -verbose and -certs options for more details.

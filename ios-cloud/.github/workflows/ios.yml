@@ -1,0 +1,46 @@
+name: Daozang unsigned iPhone
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ios:
+    if: github.event.repository.private
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify offline assets
+        run: |
+          cat volumes/library.part??? > assets/library.sqlite
+          shasum -a 256 -c checksums.txt
+          test "$(sqlite3 assets/library.sqlite 'PRAGMA quick_check;')" = ok
+      - name: Compile Flutter for physical iPhones
+        run: |
+          git clone --depth 1 --branch 3.50.4 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+          test "$(git -C "$RUNNER_TEMP/flutter" rev-parse HEAD)" = fd84ba6db81a704a5cc59ea539c3ecc244c930b3
+          export PATH="$RUNNER_TEMP/flutter/bin:$PATH"
+          flutter config --no-analytics
+          sed -i '' 's|https://pub.flutter-io.cn|https://pub.dev|g' pubspec.lock
+          flutter pub get --enforce-lockfile
+          flutter build ios --release --no-codesign --no-pub
+      - name: Package and inspect unsigned IPA
+        run: |
+          mkdir Payload
+          ditto build/ios/iphoneos/Runner.app Payload/Runner.app
+          app=Payload/Runner.app
+          xcrun lipo -verify_arch arm64 "$app/Runner"
+          test "$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")" = org.daozang.daozang
+          (cd "$app/Frameworks/App.framework/flutter_assets" && shasum -a 256 -c "$GITHUB_WORKSPACE/checksums.txt")
+          ditto -c -k --keepParent Payload Daozang-unsigned.ipa
+          unzip -tq Daozang-unsigned.ipa
+          shasum -a 256 Daozang-unsigned.ipa > Daozang-unsigned.ipa.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Daozang-iOS-unsigned
+          path: Daozang-unsigned.ipa*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
