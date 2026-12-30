@@ -1,0 +1,36 @@
+name: Import verified Daozang 0.1.0 source
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.actor == 'hjmj007' && github.repository == 'hjmj007/daozang' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify archive and import source tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test ! -e app
+          id=$(gh api repos/hjmj007/daozang/releases --jq '[.[] | .assets[] | select(.name=="Daozang-Source.zip")][0].id')
+          test -n "$id"
+          gh api -H 'Accept: application/octet-stream' "repos/hjmj007/daozang/releases/assets/$id" > "$RUNNER_TEMP/source.zip"
+          echo '38f5849ca1ef66f70b18562f78d9e14925d12354f8eee9f95d5c017671a5c6ea  '"$RUNNER_TEMP/source.zip" | sha256sum -c -
+          python -m zipfile -e "$RUNNER_TEMP/source.zip" .
+          echo '973f88758d621de06bd46f93121fcd041c2ac940346c4b9185029a4524997a86  app/assets/library.sqlite' | sha256sum -c -
+          test "$(find data/source -name '*.txt' | wc -l)" -eq 1682
+          python - <<'PY'
+          from pathlib import Path
+          import csv, hashlib
+          for row in csv.DictReader(open('reports/经文清单.csv',encoding='utf-8-sig')):
+              assert hashlib.sha256((Path('data/source')/row['相对路径']).read_bytes()).hexdigest()==row['SHA256']
+          Path('app/assets/library.sqlite').unlink()
+          PY
+          git add --force app data docs manual reports tools ios-cloud/.github .gitattributes .gitignore README.md BUILD.md LICENSE NOTICE.md 使用指南.md
+          git update-index --chmod=+x app/android/gradlew tools/build_apple.sh
+          test "$(git diff --cached --name-only | wc -l)" -eq 1869
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '发布道藏书阁 0.1.0 源码、经文、目录与图解手册'
+          git push origin HEAD:main
